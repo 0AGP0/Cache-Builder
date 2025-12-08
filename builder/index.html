@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catch Site Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="builder-container">
+    <div class="toolbar">
+      <h1>Catch Site Builder</h1>
+      <div class="toolbar-actions">
+        <button id="pasteBtn" class="paste-btn" style="display: none;">
+          📋 Yapıştır
+        </button>
+      </div>
+    </div>
+    <div id="canvas" class="canvas">
+      <div class="empty-state">
+        <p>Bileşen eklemek için sol panelden seçim yapın</p>
+        <p class="hint">veya extension ile bir div seçip yapıştırın</p>
+      </div>
+    </div>
+  </div>
+  
+  <script src="builder.js"></script>
+</body>
+</html>
+

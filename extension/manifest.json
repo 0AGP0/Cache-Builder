@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Catch Site Builder",
+  "version": "1.0.0",
+  "description": "Web sitelerinden div seçip builder'a screenshot olarak yapıştır",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["html2canvas.min.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Div Seçimi Aktif Et"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["html2canvas.min.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
